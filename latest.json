@@ -1,6 +1,6 @@
 {
- "version": "2.0.0",
- "notes": "Versão 2.0: tela mais simples (Gravar, Executar, Adicionar passo), barra de gravação com botões, pausas humanizadas automáticas, Adicionar passo com todas as ações (esperar sumir, horário, tecla, arquivo, ler texto/QR, print, copiar/colar, pergunta Sim/Não, fechar janela, escrever da lista, detectar imagem) e ALVO INTELIGENTE: cada clique acha o botão de outro jeito se a plataforma mudar (foto, entorno, texto, janela) e aprende a aparência nova.",
- "sha256": "35808e8d937333218cdc27b5ad28447f77da8fc31ac89db78b148db829da68b1",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.0.0.zip"
+ "version": "2.0.1",
+ "notes": "Correção do Detector nas variações: o AutomaDark fica minimizado enquanto o detector está aberto (antes a janela cobria a área e ele não achava). Novo botão “Adicionar mesmo sem achar agora” para colocar uma logo que ainda não aparece na tela; na hora de rodar ele procura em qualquer tamanho.",
+ "sha256": "42057a3afcd7fbde06479fc25d7d213a4e0ab4b67f6385e2e040003a5c486445",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.0.1.zip"
 }
