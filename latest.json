@@ -1,6 +1,6 @@
 {
- "version": "2.0.1",
- "notes": "Correção do Detector nas variações: o AutomaDark fica minimizado enquanto o detector está aberto (antes a janela cobria a área e ele não achava). Novo botão “Adicionar mesmo sem achar agora” para colocar uma logo que ainda não aparece na tela; na hora de rodar ele procura em qualquer tamanho.",
- "sha256": "42057a3afcd7fbde06479fc25d7d213a4e0ab4b67f6385e2e040003a5c486445",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.0.1.zip"
+ "version": "2.1.0",
+ "notes": "Abrir aplicativo agora mostra a lista de todos os apps instalados no PC (com busca). Abrir site deixa escolher o navegador (Chrome, Edge, Firefox, Brave, Opera) ou um perfil do AdsPower. Nova integração com a API do AdsPower: botão 🧭 AdsPower para conectar e gerenciar perfis, proxies e grupos, e passos novos para abrir/fechar perfis, abrir site no perfil, criar/mudar/apagar perfis, trocar proxy, fingerprint novo, limpar cookies e mais.",
+ "sha256": "fa4c66408d9ab3e8e26d132715e01930edb35e65fda97c8e4f09a2ca6e2f7f21",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.1.0.zip"
 }
