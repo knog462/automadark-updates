@@ -1,6 +1,6 @@
 {
- "version": "1.3.0",
- "notes": "Detector de imagem: agora você marca a área onde ele procura (por cima da tela, sem print), vê a área ao vivo e o passo guarda essa área para rodar mais rápido e certeiro.",
- "sha256": "2abf5d56c6e772f809cc693a2005de2f28dc2da849f8ad0ad1f0c8d6a6977b43",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-1.3.0.zip"
+ "version": "2.0.0",
+ "notes": "Versão 2.0: tela mais simples (Gravar, Executar, Adicionar passo), barra de gravação com botões, pausas humanizadas automáticas, Adicionar passo com todas as ações (esperar sumir, horário, tecla, arquivo, ler texto/QR, print, copiar/colar, pergunta Sim/Não, fechar janela, escrever da lista, detectar imagem) e ALVO INTELIGENTE: cada clique acha o botão de outro jeito se a plataforma mudar (foto, entorno, texto, janela) e aprende a aparência nova.",
+ "sha256": "35808e8d937333218cdc27b5ad28447f77da8fc31ac89db78b148db829da68b1",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.0.0.zip"
 }
