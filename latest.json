@@ -1,6 +1,6 @@
 {
- "version": "1.1.0",
- "notes": "Atalhos de uma tecla: com o AutomaDark aberto, aperte a letra e clique na tela. S clique, D duplo, R direito, I imagem, Shift+I reserva, O texto (OCR), T digitar, K tecla, E esperar, M mover, A arrastar, C cor, L repetir, H humanizar.",
- "sha256": "8d552e87b332d22eb6f9a0f87b6a5ff10f5fba8ec10e9d66c378948c153ebddb",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-1.1.0.zip"
+ "version": "1.2.0",
+ "notes": "Detector de imagem (botão 🔍 ou tecla P): abra um arquivo, cole uma imagem ou recorte; ele acha na tela em qualquer tamanho e cria o passo de clicar. Adicionar passo agora pede para escolher o lugar na tela depois de escolher o tipo.",
+ "sha256": "a525e7f97a3be44eadac686e333300d447260b9689446f5761c2b24b09fd99fe",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-1.2.0.zip"
 }
