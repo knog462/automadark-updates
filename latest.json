@@ -1,6 +1,6 @@
 {
- "version": "2.1.0",
- "notes": "Abrir aplicativo agora mostra a lista de todos os apps instalados no PC (com busca). Abrir site deixa escolher o navegador (Chrome, Edge, Firefox, Brave, Opera) ou um perfil do AdsPower. Nova integração com a API do AdsPower: botão 🧭 AdsPower para conectar e gerenciar perfis, proxies e grupos, e passos novos para abrir/fechar perfis, abrir site no perfil, criar/mudar/apagar perfis, trocar proxy, fingerprint novo, limpar cookies e mais.",
- "sha256": "fa4c66408d9ab3e8e26d132715e01930edb35e65fda97c8e4f09a2ca6e2f7f21",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.1.0.zip"
+ "version": "2.2.0",
+ "notes": "Teclas e atalhos refeitos: escolha qualquer tecla clicando (inclusive volume, mídia, F13–F24, teclado numérico) e monte atalhos com Ctrl/Alt/Shift/Win pelos botões — agora Win+R, Win+D, Win+E e outros funcionam. Lista de atalhos prontos. Novo: segurar tecla por um tempo, segurar apertada e soltar depois. Novo passo Executar comando: pelo Executar (Win+R), no CMD ou no PowerShell, guardando o resultado numa variável.",
+ "sha256": "ecdc594b11a7db9174a999b7a064ac63fa941b45e85f1d3e4defe96cac6d2bce",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.2.0.zip"
 }
