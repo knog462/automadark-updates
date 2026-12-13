@@ -1,6 +1,6 @@
 {
- "version": "1.0.0",
- "notes": "Primeira versão do AutomaDark.",
- "sha256": "7afb5d60f8ab01bea770152923746f838e1681773586435e43c15bf5ee2c7eac",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-1.0.0.zip"
+ "version": "1.1.0",
+ "notes": "Atalhos de uma tecla: com o AutomaDark aberto, aperte a letra e clique na tela. S clique, D duplo, R direito, I imagem, Shift+I reserva, O texto (OCR), T digitar, K tecla, E esperar, M mover, A arrastar, C cor, L repetir, H humanizar.",
+ "sha256": "85d1881d837945e4824a287e6f8ba3712102cdfaf12f436fb79becc3eb4909c8",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-1.1.0.zip"
 }
