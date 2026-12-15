@@ -1,6 +1,6 @@
 {
- "version": "2.3.0",
- "notes": "A Central de Postagem agora vem junto com o AutomaDark, no mesmo pacote: atualizar por qualquer um dos dois atualiza os dois. Botão 📮 Central no AutomaDark e botão Atualizar na Central. Na Central, nova aba Macro (AutomaDark) com o editor de macros e o Postar com macro: escolha o macro, os perfis e como postar, e a Central passa o vídeo e a legenda ([video], [legenda], [perfil]…) para o macro. Parar agora encerra na hora comandos do CMD/PowerShell.",
- "sha256": "25fda836408086a92e70570ebc7cc04005b165681ffd451fcd5518da560886df",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.3.0.zip"
+ "version": "2.3.1",
+ "notes": "AutomaDark ganhou ícone próprio (no lugar do ícone do Python): na janela, na barra de tarefas e no atalho da Área de Trabalho e do Menu Iniciar, que são consertados sozinhos ao abrir o app.",
+ "sha256": "02a278e99b7f863d40e46667b385aa5e1bbab3f76b78b128c15718e6450812ea",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.3.1.zip"
 }
