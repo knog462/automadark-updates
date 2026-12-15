@@ -1,6 +1,6 @@
 {
- "version": "2.3.2",
- "notes": "Novo passo ⏳ Esperar a página carregar: pelo navegador do perfil do AdsPower (sem imagem, o mais certeiro), pela tela parar de mexer ou por uma imagem aparecer. Detector acha ícones pequenos mesmo com o mouse em cima ou fundo diferente. Procurar agora mostra o lugar mais parecido e sugere a precisão quando não acha. Corrigido o Procurar agora do Esperar imagem sumir.",
- "sha256": "e63f7e721ca91561005d6b76756627f87d59ddf598ea3df861c66b41b0d28d7a",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.3.2.zip"
+ "version": "2.3.3",
+ "notes": "Esperar a página carregar acha sozinho o navegador do AdsPower que está aberto (se tiver vários, o que está na frente da tela) — não precisa mais rodar pela Central nem escolher o perfil. O AutomaDark usa o endereço do AdsPower salvo na Central.",
+ "sha256": "ea99a4bbd64f52bdf1ea38958c830d571e0ed842614d0a8f55258844feeeaa9b",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.3.3.zip"
 }
