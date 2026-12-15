@@ -1,6 +1,6 @@
 {
- "version": "2.3.3",
- "notes": "Esperar a página carregar acha sozinho o navegador do AdsPower que está aberto (se tiver vários, o que está na frente da tela) — não precisa mais rodar pela Central nem escolher o perfil. O AutomaDark usa o endereço do AdsPower salvo na Central.",
- "sha256": "ea99a4bbd64f52bdf1ea38958c830d571e0ed842614d0a8f55258844feeeaa9b",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.3.3.zip"
+ "version": "2.3.4",
+ "notes": "Menus que abrem com o mouse em cima (ex.: barra lateral do Instagram): ao marcar um clique ou recortar uma imagem, aperte Espaço para soltar a tela, passe o mouse até o menu abrir e ele marca numa contagem. Rodando, o Clicar passa o mouse por cima de onde o botão ficava quando não acha de cara, e procura de novo.",
+ "sha256": "2ac8b498fb45f2bc7fb75f1042243b80a22829a65a8ce20f0676e28f28cdc6aa",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.3.4.zip"
 }
