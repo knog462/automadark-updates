@@ -1,6 +1,6 @@
 {
- "version": "2.3.1",
- "notes": "AutomaDark ganhou ícone próprio (no lugar do ícone do Python): na janela, na barra de tarefas e no atalho da Área de Trabalho e do Menu Iniciar, que são consertados sozinhos ao abrir o app.",
- "sha256": "02a278e99b7f863d40e46667b385aa5e1bbab3f76b78b128c15718e6450812ea",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.3.1.zip"
+ "version": "2.3.2",
+ "notes": "Novo passo ⏳ Esperar a página carregar: pelo navegador do perfil do AdsPower (sem imagem, o mais certeiro), pela tela parar de mexer ou por uma imagem aparecer. Detector acha ícones pequenos mesmo com o mouse em cima ou fundo diferente. Procurar agora mostra o lugar mais parecido e sugere a precisão quando não acha. Corrigido o Procurar agora do Esperar imagem sumir.",
+ "sha256": "e63f7e721ca91561005d6b76756627f87d59ddf598ea3df861c66b41b0d28d7a",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.3.2.zip"
 }
