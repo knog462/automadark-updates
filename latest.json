@@ -1,6 +1,6 @@
 {
- "version": "2.3.4",
- "notes": "Menus que abrem com o mouse em cima (ex.: barra lateral do Instagram): ao marcar um clique ou recortar uma imagem, aperte Espaço para soltar a tela, passe o mouse até o menu abrir e ele marca numa contagem. Rodando, o Clicar passa o mouse por cima de onde o botão ficava quando não acha de cara, e procura de novo.",
- "sha256": "2ac8b498fb45f2bc7fb75f1042243b80a22829a65a8ce20f0676e28f28cdc6aa",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.3.4.zip"
+ "version": "2.4.0",
+ "notes": "Modo Fluxo (igual ao n8n): troque entre Lista e Fluxo no topo do macro. Blocos ligados por linhas — verde = deu certo, vermelha = não achou (plano B). Blocos novos: Caminho sorteado, Repetir e Fim. Humanizar sorteia a pausa de cada linha. Novo Insistir até achar: caça o item e só continua quando achar. Quando um passo falha, ele guarda o print da tela: é só marcar no print onde o item está agora e Rodar a partir daqui.",
+ "sha256": "a364df61b4ba3030b5a044541b68c2f2eb5704777b2599348d1864e52d3ab754",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.4.0.zip"
 }
