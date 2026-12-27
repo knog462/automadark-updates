@@ -1,6 +1,6 @@
 {
- "version": "2.5.1",
- "notes": "Navegador igual ao PostDark: identidade fixa por perfil com placa de vídeo diferente, ponte própria para proxy SOCKS5 com senha, cópia de segurança dos cookies e o mesmo Camoufox 152 (usa o do PostDark se já estiver baixado)",
- "sha256": "693b1b68f114a34732bb00f21498e020a459f6d04907aef8e91dfb9630152e4d",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.5.1.zip"
+ "version": "2.5.2",
+ "notes": "Analisar página: tabela sem caixas espremidas e botões como Voltar e Ajuda já vêm como Ignorar",
+ "sha256": "979271ef5c3d84ff3d161c077bf6cadca2bb62a2c0908937199a42d879db055a",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.5.2.zip"
 }
