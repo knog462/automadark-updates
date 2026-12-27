@@ -1,6 +1,6 @@
 {
- "version": "2.5.2",
- "notes": "Analisar página: tabela sem caixas espremidas e botões como Voltar e Ajuda já vêm como Ignorar",
- "sha256": "979271ef5c3d84ff3d161c077bf6cadca2bb62a2c0908937199a42d879db055a",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.5.2.zip"
+ "version": "2.5.3",
+ "notes": "Nome de usuário: espera o ✓ verde; se der ✗ troca (mariaclara → mariaaclaraa → mariaaclaraa1…) · Analisar página acha Dia/Mês/Ano da data de nascimento",
+ "sha256": "361f9c3b8d91548eea419637d7114d66c909ef57a43516fdcff479343e2bc120",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.5.3.zip"
 }
