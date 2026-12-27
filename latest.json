@@ -1,6 +1,6 @@
 {
- "version": "2.5.3",
- "notes": "Nome de usuário: espera o ✓ verde; se der ✗ troca (mariaclara → mariaaclaraa → mariaaclaraa1…) · Analisar página acha Dia/Mês/Ano da data de nascimento",
- "sha256": "361f9c3b8d91548eea419637d7114d66c909ef57a43516fdcff479343e2bc120",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.5.3.zip"
+ "version": "2.6.0",
+ "notes": "Placar de criados e erros · passo a passo simples no painel · erro por foto, mensagem ou página",
+ "sha256": "049420abb49709e0c7cfbdeb8f902e0c15708678e3147c0b6e811ef7101d6bf2",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.6.0.zip"
 }
