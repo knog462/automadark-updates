@@ -1,6 +1,6 @@
 {
- "version": "2.4.0",
- "notes": "Modo Fluxo (igual ao n8n): troque entre Lista e Fluxo no topo do macro. Blocos ligados por linhas — verde = deu certo, vermelha = não achou (plano B). Blocos novos: Caminho sorteado, Repetir e Fim. Humanizar sorteia a pausa de cada linha. Novo Insistir até achar: caça o item e só continua quando achar. Quando um passo falha, ele guarda o print da tela: é só marcar no print onde o item está agora e Rodar a partir daqui.",
- "sha256": "a364df61b4ba3030b5a044541b68c2f2eb5704777b2599348d1864e52d3ab754",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.4.0.zip"
+ "version": "2.5.0",
+ "notes": "Navegador Camoufox: analisar página, gravar e exportar programa · Aba Nomes com gerador de nome/usuário/senha · SMS pelo 5sim · Código e link no e-mail · Código 2FA",
+ "sha256": "5f75c80b151935b0b8bf0bd3a58dfcd921b1245a9fb54ca2e5517a8f381aea17",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.5.0.zip"
 }
