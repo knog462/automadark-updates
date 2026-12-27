@@ -1,6 +1,6 @@
 {
- "version": "2.5.0",
- "notes": "Navegador Camoufox: analisar página, gravar e exportar programa · Aba Nomes com gerador de nome/usuário/senha · SMS pelo 5sim · Código e link no e-mail · Código 2FA",
- "sha256": "5f75c80b151935b0b8bf0bd3a58dfcd921b1245a9fb54ca2e5517a8f381aea17",
- "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.5.0.zip"
+ "version": "2.5.1",
+ "notes": "Navegador igual ao PostDark: identidade fixa por perfil com placa de vídeo diferente, ponte própria para proxy SOCKS5 com senha, cópia de segurança dos cookies e o mesmo Camoufox 152 (usa o do PostDark se já estiver baixado)",
+ "sha256": "693b1b68f114a34732bb00f21498e020a459f6d04907aef8e91dfb9630152e4d",
+ "url": "https://raw.githubusercontent.com/knog462/automadark-updates/main/versoes/AutomaDark-2.5.1.zip"
 }
